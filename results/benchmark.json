@@ -1,0 +1,80 @@
+[
+ {
+  "robots": 2,
+  "instances": 25,
+  "cbs_solved": 25,
+  "prioritized_solved": 25,
+  "both_solved": 25,
+  "cbs_mean_cost": 19.64,
+  "prioritized_mean_cost": 19.64,
+  "alone_mean_cost": 19.64,
+  "cbs_mean_nodes": 0.08,
+  "cbs_ms": 0.18011336000000042,
+  "prioritized_ms": 0.15719504000000023
+ },
+ {
+  "robots": 4,
+  "instances": 25,
+  "cbs_solved": 25,
+  "prioritized_solved": 25,
+  "both_solved": 25,
+  "cbs_mean_cost": 40.52,
+  "prioritized_mean_cost": 40.96,
+  "alone_mean_cost": 40.0,
+  "cbs_mean_nodes": 1.64,
+  "cbs_ms": 0.6910432799999999,
+  "prioritized_ms": 0.3306532399999995
+ },
+ {
+  "robots": 6,
+  "instances": 25,
+  "cbs_solved": 25,
+  "prioritized_solved": 25,
+  "both_solved": 25,
+  "cbs_mean_cost": 61.16,
+  "prioritized_mean_cost": 65.0,
+  "alone_mean_cost": 59.68,
+  "cbs_mean_nodes": 10.52,
+  "cbs_ms": 3.4156183199999983,
+  "prioritized_ms": 0.5909033999999946
+ },
+ {
+  "robots": 8,
+  "instances": 25,
+  "cbs_solved": 21,
+  "prioritized_solved": 25,
+  "both_solved": 21,
+  "cbs_mean_cost": 80.47619047619048,
+  "prioritized_mean_cost": 84.33333333333333,
+  "alone_mean_cost": 77.04761904761905,
+  "cbs_mean_nodes": 126.85714285714286,
+  "cbs_ms": 147.71841327999996,
+  "prioritized_ms": 0.8410250000000462
+ },
+ {
+  "robots": 10,
+  "instances": 25,
+  "cbs_solved": 18,
+  "prioritized_solved": 22,
+  "both_solved": 16,
+  "cbs_mean_cost": 100.5625,
+  "prioritized_mean_cost": 108.3125,
+  "alone_mean_cost": 96.0625,
+  "cbs_mean_nodes": 414.0,
+  "cbs_ms": 299.6938134,
+  "prioritized_ms": 2.8980566800001033
+ },
+ {
+  "robots": 12,
+  "instances": 25,
+  "cbs_solved": 6,
+  "prioritized_solved": 25,
+  "both_solved": 6,
+  "cbs_mean_cost": 129.5,
+  "prioritized_mean_cost": 137.66666666666666,
+  "alone_mean_cost": 124.66666666666667,
+  "cbs_mean_nodes": 299.3333333333333,
+  "cbs_ms": 649.67677328,
+  "prioritized_ms": 1.6884632799996524
+ }
+]
